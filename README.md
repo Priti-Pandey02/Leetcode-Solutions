@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0704-binary-search) |
+| [0733-flood-fill](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [1470-shuffle-the-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1470-shuffle-the-array) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0733-flood-fill](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
@@ -117,4 +119,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0060-permutation-sequence](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0060-permutation-sequence) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0779-k-th-symbol-in-grammar) |
+## Depth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0733-flood-fill) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
