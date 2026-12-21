@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0779-k-th-symbol-in-grammar](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 | [1512-number-of-good-pairs](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/2469-convert-the-temperature) |
 ## Counting
 |  |
 | ------- |
