@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0136-single-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Hash Table
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0189-rotate-array) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 | [1512-number-of-good-pairs](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -114,4 +116,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0060-permutation-sequence) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 <!---LeetCode Topics End-->
