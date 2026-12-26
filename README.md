@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [3842-toggle-light-bulbs](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1512-number-of-good-pairs) |
+| [3842-toggle-light-bulbs](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -54,12 +56,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [3842-toggle-light-bulbs](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3842-toggle-light-bulbs](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
