@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0494-target-sum](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0494-target-sum) |
+| [0605-can-place-flowers](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0605-can-place-flowers](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
 ## Enumeration
 |  |
 | ------- |
