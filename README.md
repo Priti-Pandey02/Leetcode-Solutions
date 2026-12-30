@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1672-richest-customer-wealth](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0605-can-place-flowers](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0807-max-increase-to-keep-city-skyline) |
 ## Enumeration
 |  |
 | ------- |
