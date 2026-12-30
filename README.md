@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0494-target-sum](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0605-can-place-flowers](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/Priti-Pandey02/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Counting Sort
 |  |
